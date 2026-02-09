@@ -1,0 +1,22 @@
+
+<suite name="ParamSuite" parallel="false">
+    <test name="RunChromeHeaded">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="url" value="https://example.com"/>
+        <parameter name="username" value="vengababu"/>
+        <parameter name="headless" value="false"/>
+        <classes>
+            <class name="your.package.ParametrizedTest"/>
+        </classes>
+    </test>
+
+    <test name="RunFirefoxHeadless">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="url" value="https://example.com"/>
+        <parameter name="username" value="qa.user"/>
+        <parameter name="headless" value="true"/>
+        <classes>
+            <class name="your.package.ParametrizedTest"/>
+        </classes>
+       </test>
+</suite>

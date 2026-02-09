@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Facebook login">
+  <test thread-count="5" name="FbTest">
+  
+  <parameter name="browser" value="chrome"/>
+  
+  <parameter name="url" value="https://www.facebook.com/"/>
+  
+  <parameter name="username" value="BabuYadav"/>
+  
+    <classes>
+      <class name="com.selenium.testng.PropertiesFile"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

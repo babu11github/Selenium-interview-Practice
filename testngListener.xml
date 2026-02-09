@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+
+  <listener>
+  <listener class-name="com.listeners.demo.ListenerDemoExample"/>
+  </listener>
+  
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.listeners.demo.GoogleTitleVerifyTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+<!-- Declaring groups and methods-->
+
+ <!-- <test name="Regression1">
+  <groups>
+    <run>
+      <exclude name="brokenTests"/>
+      <include name="checkinTests"/>
+    </run>
+  </groups>
+
+  <classes>
+    <class name="test.IndividualMethodsTest">
+      <methods>
+        <include name="testMethod"/>
+      </methods>
+    </class>
+  </classes>
+</test> 
+
+Running from cmd 
+java org.testng.TestNG testng1.xml [testng2.xml testng3.xml ...]  -->
